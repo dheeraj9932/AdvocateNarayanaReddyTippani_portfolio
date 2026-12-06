@@ -1,0 +1,13 @@
+{
+  "name": "advocate-tippani-narayana-reddy-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Informational portfolio and weekly legal awareness website for Advocate Tippani Narayana Reddy (TS/1286/2002)",
+  "scripts": {
+    "build": "node scripts/update-blogs.js",
+    "test": "node --test tests/site.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

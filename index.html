@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tippani Narayana Reddy | Advocate, Legal Consultant & Medico-Legal Professional | Hyderabad</title>
+  <meta name="description" content="Official informational profile of Advocate Tippani Narayana Reddy (Enrolment No. TS/1286/2002, 24 Years of Practice). Civil, Criminal, Sessions, High Court Writs, Medico-Legal Evidence, and NALSAR ADR & Arbitration in Hyderabad, Secunderabad & Ranga Reddy District." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Bar Council of India (Rule 36) Mandatory Disclaimer Modal -->
+  <div id="bci-disclaimer-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="bci-modal-title">
+    <div class="modal-dialog">
+      <span class="section-kicker">Bar Council of India Compliance Notice</span>
+      <h2 id="bci-modal-title">Legal Disclaimer &amp; Non-Solicitation Declaration</h2>
+      <p>
+        In accordance with the rules of the <strong>Bar Council of India</strong> governing professional conduct—particularly <strong>Rule 36 of Part VI, Chapter II</strong>—advocates are prohibited from soliciting work or advertising, either directly or indirectly.
+      </p>
+      <p>By clicking <strong>"I Agree &amp; Enter"</strong> below, the visitor acknowledges and confirms that:</p>
+      <ul>
+        <li>There has been no advertisement, personal communication, solicitation, invitation, or inducement of any sort whatsoever from <strong>Advocate Tippani Narayana Reddy</strong> or <strong>TJB Advocates and Associates</strong> to solicit any work through this website.</li>
+        <li>The visitor wishes to gain more information about Advocate Tippani Narayana Reddy, his academic qualifications, professional enrolment, and legal awareness articles for the visitor's own informational and educational use.</li>
+        <li>The contents of this website are strictly informational and intended to promote public legal awareness; nothing herein constitutes formal legal advice or creates an advocate-client relationship.</li>
+      </ul>
+      <button type="button" id="bci-accept-btn" class="btn btn-gold">I Agree &amp; Enter Website</button>
+    </div>
+  </div>
+
+  <!-- Article Reader Modal (for reading Markdown blog posts without leaving the page) -->
+  <div id="article-reader-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <span class="section-kicker" style="margin-bottom:0;">Weekly Legal Awareness Article</span>
+        <button type="button" id="close-article-reader" class="btn btn-outline btn-sm">Close ✕</button>
+      </div>
+      <div id="article-reader-content"></div>
+    </div>
+  </div>
+
+  <!-- Top Enrolment & Quick Contact Utility Strip -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div class="enrolment-pill">
+        <span>Bar Council of Telangana Enrolment No.: <strong>TS/1286/2002</strong></span>
+        <span>•</span>
+        <span>Enrolled: <strong>25 July 2002 (24 Years Practice)</strong></span>
+      </div>
+      <div class="top-contact-links">
+        <a href="https://wa.me/919963583757?text=Namaste%20Advocate%20Tippani%20Narayana%20Reddy%20garu%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20inquire%20about%20a%20legal%20consultation." target="_blank" rel="noopener">WhatsApp: +91 9963583757</a>
+        <a href="tel:+919963583757">Call: 9963583757 / 7396365979</a>
+        <a href="mailto:narayanreddy.tippani@gmail.com">narayanreddy.tippani@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-name">TIPPANI NARAYANA REDDY</span>
+        <span class="brand-sub">Advocate | Medico-Legal &amp; ADR Professional</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#courts">Courts</a></li>
+          <li><a href="#signature-expertise">Medico-Legal &amp; ADR</a></li>
+          <li><a href="#practice-areas">Areas of Practice</a></li>
+          <li><a href="#about">About &amp; Qualifications</a></li>
+          <li><a href="#free-guidance">Free Legal Guidance</a></li>
+          <li><a href="blog.html">Legal Awareness Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta-group">
+        <a href="https://wa.me/919963583757?text=Namaste%20Advocate%20Tippani%20Narayana%20Reddy%20garu%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20inquire%20about%20a%20legal%20consultation." target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp</a>
+        <a href="#contact" class="btn btn-navy btn-sm">Office &amp; Call</a>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-drawer">Menu ☰</button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courts">Courts &amp; Forums</a></li>
+        <li><a href="#signature-expertise">Medical, Medico-Legal &amp; ADR Expertise</a></li>
+        <li><a href="#practice-areas">Areas of Legal Practice</a></li>
+        <li><a href="#about">About &amp; Educational Qualifications</a></li>
+        <li><a href="#free-guidance">Free Legal Guidance Initiative</a></li>
+        <li><a href="blog.html">Weekly Legal Awareness Articles</a></li>
+        <li><a href="#contact">Contact the Advocate</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION: FIRST 10 SECONDS IMPRESSION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Advocate Portrait Column -->
+        <div class="portrait-card">
+          <div class="portrait-frame">
+            <img src="assets/Thoughtful Portrait in a Refined Lounge.png" alt="Advocate Tippani Narayana Reddy" />
+          </div>
+          <div class="portrait-caption">
+            <span class="portrait-caption-badge">ENROLMENT NO.: TS/1286/2002</span>
+            <p>Enrolled: 25 July 2002 • 24 Years of Active Legal Practice</p>
+            <p style="margin-top:0.25rem;color:#fcd34d;font-weight:600;">TJB Advocates and Associates, L.B. Nagar, Hyderabad</p>
+          </div>
+        </div>
+
+        <!-- Advocate Credentials & Core Introduction Column -->
+        <div>
+          <span class="hero-eyebrow">Legal Guidance – Know Your Rights, Protect Your Future</span>
+          <h1 class="hero-title">Tippani Narayana Reddy</h1>
+          <p class="hero-roles">ADVOCATE &nbsp;|&nbsp; LEGAL CONSULTANT &nbsp;|&nbsp; MEDICO-LEGAL PROFESSIONAL &nbsp;|&nbsp; ADR SPECIALIST</p>
+
+          <!-- All 5 Academic Degrees & Specialisations at a Glance -->
+          <div class="degree-chips" aria-label="Academic Qualifications">
+            <span class="degree-chip">B.A.</span>
+            <span class="degree-chip">LL.B.</span>
+            <span class="degree-chip highlight">LL.M. (Corporate Law)</span>
+            <span class="degree-chip highlight">LL.M. (Constitutional Law)</span>
+            <span class="degree-chip highlight">PGDADR – Alternative Dispute Resolution (NALSAR University of Law)</span>
+          </div>
+
+          <!-- Separate Introduction (Avoiding Full Resume Dump) -->
+          <div class="hero-intro-box">
+            <p>
+              With <strong>24 years of experience</strong> in civil and criminal litigation, I believe that every individual deserves to understand their legal rights and the remedies available under the law.
+            </p>
+            <p>
+              Whether the matter concerns property disputes, criminal trials, medico-legal &amp; medical negligence claims, arbitration &amp; ADR settlements, family disputes, cheque dishonour cases, or motor accident claims, my endeavour is to help individuals understand their legal position and the appropriate remedies available to them.
+            </p>
+            <p>Your rights matter. Know the law. Seek justice.</p>
+          </div>
+
+          <!-- Key First-Impression Credibility Metrics -->
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <span class="metric-label">Experience at Bar</span>
+              <span class="metric-value">24 Years (Since 2002)</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Highest Court</span>
+              <span class="metric-value">High Court (Writs &amp; Appeals)</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Primary Jurisdiction</span>
+              <span class="metric-value">Hyderabad, Secunderabad &amp; Ranga Reddy</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Unique Edge</span>
+              <span class="metric-value">Medico-Legal &amp; NALSAR PGDADR</span>
+            </div>
+          </div>
+
+          <!-- Immediate Contact Actions -->
+          <div class="hero-actions">
+            <a href="https://wa.me/919963583757?text=Namaste%20Advocate%20Tippani%20Narayana%20Reddy%20garu%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20inquire%20about%20a%20legal%20consultation." target="_blank" rel="noopener" class="btn btn-whatsapp">
+              WhatsApp: 9963583757
+            </a>
+            <a href="tel:+919963583757" class="btn btn-gold">
+              Call: 9963583757 / 7396365979
+            </a>
+            <a href="mailto:narayanreddy.tippani@gmail.com" class="btn btn-outline">
+              Email: narayanreddy.tippani@gmail.com
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              L.B. Nagar Office Address →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. COURTS & JUDICIAL FORUMS (ORDERED HIGHEST TO PRIMARY) -->
+    <section id="courts" class="courts-banner">
+      <div class="container">
+        <span class="section-kicker">Judicial &amp; Quasi-Judicial Forums of Practice</span>
+        <h2 class="section-title" style="font-size:1.45rem;margin-bottom:0.25rem;">Courts Where Advocate Tippani Narayana Reddy Practises</h2>
+        <p class="section-subtitle" style="font-size:0.92rem;">Active representation across appellate, constitutional, trial, and specialized tribunals in Telangana.</p>
+
+        <div class="courts-grid">
+          <div class="court-tier-card tier-highest">
+            <span class="court-tier-badge">Highest Forum • Constitutional &amp; Appellate</span>
+            <h3>High Court of Telangana</h3>
+            <p>
+              Writ Petitions under <strong>Articles 226 and 227 of the Constitution of India</strong>, Quashing of Criminal Proceedings before the High Court, Civil Appeals, Criminal Appeals, Civil Revisions, and Criminal Revisions.
+            </p>
+          </div>
+
+          <div class="court-tier-card">
+            <span class="court-tier-badge">Primary Trial &amp; Sessions Courts</span>
+            <h3>District, Sessions, Civil &amp; Criminal Courts</h3>
+            <p>
+              Courts of Sessions, District Courts, Subordinate Civil Courts, and Criminal Magistrate Courts across <strong>Hyderabad, Secunderabad, and the erstwhile Ranga Reddy District, Telangana</strong>.
+            </p>
+          </div>
+
+          <div class="court-tier-card">
+            <span class="court-tier-badge">Specialized Commissions &amp; Tribunals</span>
+            <h3>Consumer, MACT, Family &amp; ADR Forums</h3>
+            <p>
+              District &amp; State <strong>Consumer Disputes Redressal Commissions</strong>, <strong>Motor Accident Claims Tribunals (MACT)</strong>, <strong>Family Courts</strong>, Employees’ Compensation Commissioners, and <strong>Arbitration / Mediation</strong> forums.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DUAL SIGNATURE DIFFERENTIATORS (MEDICO-LEGAL + NALSAR ADR/ARBITRATION) -->
+    <section id="signature-expertise" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Distinctive Professional Strengths</span>
+          <h2 class="section-title">Rare Subject-Matter Expertise Beyond Standard Litigation</h2>
+          <p class="section-subtitle">
+            Combining 24 years of courtroom trial experience with specialized capability in appreciating complex medical/forensic evidence and NALSAR-trained Alternative Dispute Resolution.
+          </p>
+        </div>
+
+        <div class="signature-grid">
+          <!-- Strength 1: Medical & Medico-Legal Expertise -->
+          <div class="signature-card">
+            <div>
+              <span class="signature-tag">Specialized Domain 01 • Forensic &amp; Clinical Evidence</span>
+              <h3>Medical and Medico-Legal Expertise</h3>
+              <p>
+                Considerable academic and practical command of medical subjects—including <strong>anatomy, physiology, radiology, diagnostic procedures, and medico-legal principles</strong>—providing a decisive advantage where proper appreciation of medical evidence determines the outcome of civil, consumer, or criminal trials.
+              </p>
+              <ul class="check-list two-col">
+                <li>Medical negligence cases (Complainants &amp; Opposite Parties)</li>
+                <li>Interpretation of <strong>CT and MRI</strong> findings &amp; radiology</li>
+                <li>Post-mortem reports &amp; autopsy findings analysis</li>
+                <li>Injury certificates &amp; wound certificates evaluation</li>
+                <li>Hospital treatment records &amp; case-sheet scrutiny</li>
+                <li>Cause of death &amp; forensic medical opinion appreciation</li>
+                <li>Medical evidence in murder, assault &amp; POCSO/sexual offence trials</li>
+                <li>Cross-examination of medical officers, doctors &amp; forensic experts</li>
+              </ul>
+            </div>
+            <div class="signature-note">
+              <strong>Professional Note:</strong> This expertise reflects legal and medico-legal knowledge acquired as an enrolled Advocate for examining medical evidence and cross-examining expert witnesses in judicial proceedings.
+            </div>
+          </div>
+
+          <!-- Strength 2: NALSAR PGDADR, Arbitration & Settlements -->
+          <div class="signature-card">
+            <div>
+              <span class="signature-tag">Specialized Domain 02 • NALSAR University of Law Qualification</span>
+              <h3>Alternative Dispute Resolution (ADR) &amp; Arbitration</h3>
+              <p>
+                Holder of a <strong>Post Graduate Diploma in Alternative Dispute Resolution (PGDADR)</strong> from the prestigious <strong>NALSAR University of Law</strong>, backed by dual Master of Laws degrees (<strong>LL.M. in Corporate Law</strong> &amp; <strong>LL.M. in Constitutional Law</strong>).
+              </p>
+              <ul class="check-list">
+                <li><strong>Arbitration-Related Legal Issues:</strong> Representation and legal advisory in commercial, contractual, and property arbitration proceedings.</li>
+                <li><strong>Mediation &amp; Conciliation:</strong> Facilitating structured dispute resolution in family, matrimonial, property partition, and commercial matters.</li>
+                <li><strong>Negotiation &amp; Mutual Settlements:</strong> Guiding parties toward practical, time-saving resolution through mutual understanding.</li>
+                <li><strong>Enforceable Settlement Documentation:</strong> Precision drafting of Settlement Agreements, Compromise Petitions, and Memoranda of Understanding (MoUs).</li>
+                <li><strong>Statutory Compounding:</strong> Effective settlement of Section 138 cheque dishonour and MACT compensation claims.</li>
+              </ul>
+            </div>
+            <div class="signature-note">
+              <strong>Academic Credential:</strong> PGDADR (NALSAR University of Law) • LL.M. (Corporate Law) • LL.M. (Constitutional Law).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. AREAS OF LEGAL PRACTICE (HIERARCHICAL & EXPANDABLE TO PREVENT OVERLOAD) -->
+    <section id="practice-areas" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Comprehensive Legal Representation</span>
+          <h2 class="section-title">10 Core Areas of Legal Practice and Experience</h2>
+          <p class="section-subtitle">
+            Organized for quick scanning. Filter by category or click <strong>"View Full Scope"</strong> on any card to inspect detailed proceedings handled.
+          </p>
+        </div>
+
+        <div class="practice-controls">
+          <div class="filter-pills" role="tablist" aria-label="Filter Practice Areas">
+            <button type="button" class="filter-pill active" data-filter="all">All 10 Areas</button>
+            <button type="button" class="filter-pill" data-filter="civil">Civil, Property &amp; Writs</button>
+            <button type="button" class="filter-pill" data-filter="criminal">Criminal &amp; Medico-Legal</button>
+            <button type="button" class="filter-pill" data-filter="claims">MACT, Consumer &amp; Labour</button>
+            <button type="button" class="filter-pill" data-filter="family-adr">Family, NI Act 138 &amp; ADR</button>
+          </div>
+          <button type="button" id="toggle-all-practices" class="btn btn-outline btn-sm">Expand All Practice Areas</button>
+        </div>
+
+        <div class="practice-grid">
+          <!-- A. Civil Litigation and Property Law -->
+          <article class="practice-card" data-category="civil">
+            <div class="practice-card-head">
+              <span class="practice-code">A</span>
+              <h3>Civil Litigation and Property Law</h3>
+            </div>
+            <p class="practice-summary">
+              Comprehensive civil trials, immovable property title verification, legal opinions, partition suits, injunctions, and decree execution.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">Declaration of Title</span>
+              <span class="practice-tag">Partition Suits</span>
+              <span class="practice-tag">Specific Performance</span>
+              <span class="practice-tag">Title Opinions</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Suits for declaration of title and consequential reliefs.</li>
+                <li>Suits for partition and separate possession.</li>
+                <li>Specific performance of agreements of sale.</li>
+                <li>Permanent and temporary injunction proceedings.</li>
+                <li>Recovery of money and other monetary claims.</li>
+                <li>Land and property ownership disputes.</li>
+                <li>Disputes relating to agreements, sale deeds, gift deeds and other registered documents.</li>
+                <li>Legal heirship, succession and inheritance disputes.</li>
+                <li>Family property and ancestral property disputes.</li>
+                <li>Land acquisition and compensation disputes.</li>
+                <li>Landlord and tenant disputes.</li>
+                <li>Execution proceedings and enforcement of decrees.</li>
+                <li>Civil appeals, revisions and other interlocutory applications.</li>
+              </ul>
+              <p class="practice-details-note">
+                Also provides legal opinions on immovable properties, examination of title documents, verification of ownership records, and guidance on appropriate legal remedies.
+              </p>
+            </div>
+          </article>
+
+          <!-- B. Criminal Law and Sessions Trials -->
+          <article class="practice-card" data-category="criminal">
+            <div class="practice-card-head">
+              <span class="practice-code">B</span>
+              <h3>Criminal Law and Sessions Trials</h3>
+            </div>
+            <p class="practice-summary">
+              Defense and prosecution representation across Magistrate Courts, Courts of Sessions, and High Court quashing and bail proceedings.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">Sessions Trials</span>
+              <span class="practice-tag">Bail &amp; Anticipatory Bail</span>
+              <span class="practice-tag">High Court Quashing</span>
+              <span class="practice-tag">POCSO &amp; Serious Offences</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Criminal complaints and private complaints.</li>
+                <li>Criminal trials before Magistrate Courts.</li>
+                <li>Sessions trials and serious criminal offences.</li>
+                <li>Murder and culpable homicide cases.</li>
+                <li>Rape and sexual offence cases.</li>
+                <li>Cases under the Protection of Children from Sexual Offences (POCSO) Act.</li>
+                <li>Offences involving physical injuries and assault.</li>
+                <li>Criminal intimidation, cheating and other offences.</li>
+                <li>Criminal breach of trust and property-related offences.</li>
+                <li>Criminal appeals, revisions and discharge applications.</li>
+                <li>Bail applications and anticipatory bail proceedings.</li>
+                <li>Quashing of criminal proceedings before the High Court.</li>
+                <li>Examination and cross-examination of prosecution and defence witnesses.</li>
+              </ul>
+              <p class="practice-details-note">
+                Extensive experience in analysing prosecution evidence, identifying inconsistencies in witness testimony, and examining documentary and scientific evidence.
+              </p>
+            </div>
+          </article>
+
+          <!-- C. Medical Negligence and Medico-Legal Cases -->
+          <article class="practice-card" data-category="criminal claims">
+            <div class="practice-card-head">
+              <span class="practice-code">C</span>
+              <h3>Medical Negligence and Medico-Legal Cases</h3>
+            </div>
+            <p class="practice-summary">
+              Specialized evaluation of hospital records, post-mortem reports, CT/MRI findings, wound certificates, and cross-examination of medical experts.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">Medical Negligence</span>
+              <span class="practice-tag">CT &amp; MRI Appreciation</span>
+              <span class="practice-tag">Post-Mortem &amp; Autopsy</span>
+              <span class="practice-tag">Expert Cross-Examination</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Medical negligence cases before Consumer Commissions and competent judicial forums.</li>
+                <li>Medical negligence claims on behalf of both complainants and opposite parties.</li>
+                <li>Examination of medical records, treatment documents and hospital records.</li>
+                <li>Analysis of injury certificates and wound certificates.</li>
+                <li>Examination of post-mortem reports and autopsy findings.</li>
+                <li>Understanding of cause of death and medical opinion.</li>
+                <li>Interpretation and appreciation of CT and MRI findings.</li>
+                <li>Examination of internal and external injuries.</li>
+                <li>Understanding of forensic and scientific evidence.</li>
+                <li>Medical evidence relating to assault, sexual offences and homicide.</li>
+                <li>Cross-examination of medical officers, doctors and forensic experts.</li>
+                <li>Evaluation of medical evidence in criminal and civil proceedings.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- D. Motor Vehicle Accident Claims -->
+          <article class="practice-card" data-category="claims">
+            <div class="practice-card-head">
+              <span class="practice-code">D</span>
+              <h3>Motor Vehicle Accident Claims (MACT)</h3>
+            </div>
+            <p class="practice-summary">
+              Motor Accident Claims Tribunal proceedings for fatal accidents, personal injuries, permanent disability, and compensation enhancement appeals.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">MACT Tribunals</span>
+              <span class="practice-tag">Fatal &amp; Injury Claims</span>
+              <span class="practice-tag">Permanent Disability</span>
+              <span class="practice-tag">Insurance Appeals</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Motor Accident Claims Tribunal (MACT) proceedings.</li>
+                <li>Claims arising out of fatal motor vehicle accidents.</li>
+                <li>Personal injury compensation claims.</li>
+                <li>Permanent disability compensation claims.</li>
+                <li>Loss of income and loss of future earning capacity.</li>
+                <li>Medical expenditure and attendant charges.</li>
+                <li>Compensation for pain, suffering and loss of amenities.</li>
+                <li>Examination of accident records and medical documents.</li>
+                <li>Claims against insurance companies and vehicle owners.</li>
+                <li>Cross-examination of witnesses and insurance officials.</li>
+                <li>Appeals relating to enhancement and reduction of compensation.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- E. Matrimonial and Family Law -->
+          <article class="practice-card" data-category="family-adr">
+            <div class="practice-card-head">
+              <span class="practice-code">E</span>
+              <h3>Matrimonial and Family Law</h3>
+            </div>
+            <p class="practice-summary">
+              Family Court litigation, divorce, child custody, maintenance claims, domestic violence proceedings, and mutual consent settlements.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">Family Court Litigation</span>
+              <span class="practice-tag">Divorce &amp; Custody</span>
+              <span class="practice-tag">Maintenance &amp; DV Act</span>
+              <span class="practice-tag">Personal Laws</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Proceedings under the Hindu Marriage Act, Special Marriage Act, Indian Divorce Act and other personal laws.</li>
+                <li>Restitution of conjugal rights.</li>
+                <li>Judicial separation and divorce proceedings.</li>
+                <li>Child custody and guardianship matters.</li>
+                <li>Maintenance claims.</li>
+                <li>Domestic Violence Act proceedings.</li>
+                <li>Disputes relating to matrimonial property and financial obligations.</li>
+                <li>Mutual consent divorce and settlement proceedings.</li>
+                <li>Family Court litigation and related appeals.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- F. Negotiable Instruments Act – Section 138 -->
+          <article class="practice-card" data-category="family-adr">
+            <div class="practice-card-head">
+              <span class="practice-code">F</span>
+              <h3>Negotiable Instruments Act – Section 138</h3>
+            </div>
+            <p class="practice-summary">
+              Statutory notices, filing and defense in cheque dishonour complaints, cross-examination on financial records, compounding, and appeals.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">Cheque Dishonour (Sec 138)</span>
+              <span class="practice-tag">Statutory Notices</span>
+              <span class="practice-tag">Complainant &amp; Defence</span>
+              <span class="practice-tag">Compounding</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Preparation and issuance of statutory legal notices.</li>
+                <li>Filing and conducting cheque dishonour complaints.</li>
+                <li>Defence in cheque dishonour proceedings.</li>
+                <li>Examination and cross-examination of complainants and accused persons.</li>
+                <li>Examination of cheque transactions and financial records.</li>
+                <li>Issues relating to legally enforceable debts and liabilities.</li>
+                <li>Compounding and settlement of cheque dishonour cases.</li>
+                <li>Appeals and revisions arising out of cheque dishonour proceedings.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- G. Consumer Protection Law -->
+          <article class="practice-card" data-category="claims">
+            <div class="practice-card-head">
+              <span class="practice-code">G</span>
+              <h3>Consumer Protection Law</h3>
+            </div>
+            <p class="practice-summary">
+              Representation before District and State Consumer Disputes Redressal Commissions in medical, banking, insurance, and housing disputes.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">District &amp; State Commissions</span>
+              <span class="practice-tag">Medical &amp; Insurance</span>
+              <span class="practice-tag">Housing &amp; Banking</span>
+              <span class="practice-tag">Deficiency in Service</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Medical negligence and deficiency in medical services.</li>
+                <li>Deficiency in banking and financial services.</li>
+                <li>Insurance claim disputes.</li>
+                <li>Housing and construction-related disputes.</li>
+                <li>Defective goods and deficiency in services.</li>
+                <li>Compensation claims for unfair trade practices.</li>
+                <li>Drafting consumer complaints, written versions, counters and appeals.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- H. Workmen's Compensation and Employment-Related Claims -->
+          <article class="practice-card" data-category="claims">
+            <div class="practice-card-head">
+              <span class="practice-code">H</span>
+              <h3>Workmen’s Compensation &amp; Employment Claims</h3>
+            </div>
+            <p class="practice-summary">
+              Claims under the Employees’ Compensation Act, 1923 for workplace injuries, permanent disability, loss of earning capacity, and employer liability.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">Employees’ Compensation Act</span>
+              <span class="practice-tag">Workplace Injuries</span>
+              <span class="practice-tag">Disability &amp; Death Claims</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Compensation for employment-related accidents under the Employees’ Compensation Act, 1923 (formerly Workmen’s Compensation Act).</li>
+                <li>Death and permanent disability claims.</li>
+                <li>Assessment of loss of earning capacity.</li>
+                <li>Employer and employee liability disputes.</li>
+                <li>Examination of medical and employment records.</li>
+                <li>Claims arising out of workplace injuries.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- I. Writ Petitions and Appellate Jurisdiction -->
+          <article class="practice-card" data-category="civil">
+            <div class="practice-card-head">
+              <span class="practice-code">I</span>
+              <h3>Writ Petitions and Appellate Jurisdiction</h3>
+            </div>
+            <p class="practice-summary">
+              Constitutional Writ Petitions under Articles 226 and 227, civil and criminal appeals, revisions, and challenges to statutory actions.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">Articles 226 &amp; 227 Writs</span>
+              <span class="practice-tag">Civil &amp; Criminal Appeals</span>
+              <span class="practice-tag">Revisions</span>
+              <span class="practice-tag">Constitutional Rights</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Civil appeals and criminal appeals.</li>
+                <li>Criminal revisions and civil revisions.</li>
+                <li>Writ petitions under Articles 226 and 227 of the Constitution of India.</li>
+                <li>Challenges to administrative and statutory actions.</li>
+                <li>Matters involving violation of legal and constitutional rights.</li>
+                <li>Preparation of grounds of appeal and written submissions.</li>
+                <li>Legal research and case-law analysis.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- J. Alternative Dispute Resolution and Settlements -->
+          <article class="practice-card" data-category="family-adr">
+            <div class="practice-card-head">
+              <span class="practice-code">J</span>
+              <h3>Alternative Dispute Resolution (ADR) &amp; Settlements</h3>
+            </div>
+            <p class="practice-summary">
+              NALSAR-certified ADR practice covering arbitration-related legal issues, mediation, conciliation, and drafting settlement agreements and MoUs.
+            </p>
+            <div class="practice-highlights">
+              <span class="practice-tag">PGDADR (NALSAR)</span>
+              <span class="practice-tag">Arbitration</span>
+              <span class="practice-tag">Mediation &amp; Conciliation</span>
+              <span class="practice-tag">Settlement MoUs</span>
+            </div>
+            <button type="button" class="practice-toggle-btn" aria-expanded="false">View Full Scope ▼</button>
+            <div class="practice-details">
+              <ul>
+                <li>Mediation and conciliation proceedings.</li>
+                <li>Negotiation and mutual settlement of civil, family, and commercial disputes.</li>
+                <li>Arbitration-related legal issues.</li>
+                <li>Dispute resolution through mutual understanding.</li>
+                <li>Drafting settlement agreements and memoranda of understanding (MoUs).</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT THE ADVOCATE, ACADEMIC QUALIFICATIONS & PROFESSIONAL COMPETENCIES -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Professional Background &amp; Credentials</span>
+          <h2 class="section-title">About the Advocate &amp; Educational Qualifications</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Professional Profile & Values -->
+          <div class="card-box prose-text">
+            <h3>Professional Profile &amp; Objective</h3>
+            <p>
+              I am <strong>Tippani Narayana Reddy</strong>, a practicing Advocate with <strong>24 years of professional experience</strong> in the field of law, having been enrolled with the Bar Council of Telangana under <strong>Enrolment No. TS/1286/2002 on 25 July 2002</strong>.
+            </p>
+            <p>
+              I have been actively practising before various District Courts, Subordinate Courts, Civil Courts, Criminal Courts, Courts of Sessions, Consumer Disputes Redressal Commissions, and appellate and constitutional forums in <strong>Hyderabad, Secunderabad, and the erstwhile Ranga Reddy District, Telangana</strong>.
+            </p>
+            <p>
+              My professional practice involves advising clients, examining facts and documentary evidence, providing legal opinions, drafting pleadings and legal notices, conducting trials, examining and cross-examining witnesses, presenting oral and written arguments, and handling appeals and other legal proceedings before appropriate judicial forums.
+            </p>
+            <p>
+              <strong>Professional Objective:</strong> To continue contributing to the legal profession by providing meaningful legal assistance, effective representation, and appropriate legal guidance to individuals, families, institutions, and organisations—while creating greater legal awareness among the public.
+            </p>
+
+            <h3 style="margin-top:1.5rem;">Core Professional Values</h3>
+            <ul class="check-list two-col">
+              <li>Commitment to the rule of law &amp; constitutional principles</li>
+              <li>Respect for the rights and dignity of every individual</li>
+              <li>Professional integrity and strict confidentiality</li>
+              <li>Careful examination of facts, medical &amp; forensic evidence</li>
+              <li>Responsible and ethical legal practice</li>
+              <li>Dedication towards assisting people in genuine legal difficulty</li>
+            </ul>
+          </div>
+
+          <!-- Academic Qualifications & Bar Enrolment Table -->
+          <div class="card-box">
+            <h3>Academic Qualifications</h3>
+            <ul class="qual-timeline">
+              <li class="qual-item">
+                <span class="qual-badge">LL.M.</span>
+                <div class="qual-info">
+                  <strong>Master of Laws (LL.M.) – Constitutional Law</strong>
+                  <span>Post-Graduate Specialization in Constitutional Law &amp; Writ Remedies</span>
+                </div>
+              </li>
+              <li class="qual-item">
+                <span class="qual-badge">PGDADR</span>
+                <div class="qual-info">
+                  <strong>Post Graduate Diploma in Alternative Dispute Resolution</strong>
+                  <span>NALSAR University of Law (Arbitration, Mediation &amp; Conciliation)</span>
+                </div>
+              </li>
+              <li class="qual-item">
+                <span class="qual-badge">LL.M.</span>
+                <div class="qual-info">
+                  <strong>Master of Laws (LL.M.) – Corporate Law</strong>
+                  <span>Post-Graduate Specialization in Corporate &amp; Commercial Law</span>
+                </div>
+              </li>
+              <li class="qual-item">
+                <span class="qual-badge">LL.B.</span>
+                <div class="qual-info">
+                  <strong>Bachelor of Laws (LL.B.)</strong>
+                  <span>Professional Degree in Law</span>
+                </div>
+              </li>
+              <li class="qual-item">
+                <span class="qual-badge">B.A.</span>
+                <div class="qual-info">
+                  <strong>Bachelor of Arts (B.A.)</strong>
+                  <span>Undergraduate Degree</span>
+                </div>
+              </li>
+            </ul>
+
+            <h3 style="margin-top:1.5rem;">Professional Enrolment Details</h3>
+            <table class="enrolment-table">
+              <tbody>
+                <tr>
+                  <th>Name</th>
+                  <td>Tippani Narayana Reddy</td>
+                </tr>
+                <tr>
+                  <th>Profession</th>
+                  <td>Advocate</td>
+                </tr>
+                <tr>
+                  <th>Bar Council Enrolment No.</th>
+                  <td>TS/1286/2002</td>
+                </tr>
+                <tr>
+                  <th>Date of Enrolment</th>
+                  <td>25-07-2002 (25 July 2002)</td>
+                </tr>
+                <tr>
+                  <th>Professional Experience</th>
+                  <td>24 Years</td>
+                </tr>
+                <tr>
+                  <th>Place of Practice</th>
+                  <td>Hyderabad, Secunderabad &amp; Ranga Reddy District, Telangana</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 15 Professional Skills Organized into 3 Clean Pillars -->
+        <div class="skills-pillars">
+          <div class="card-box">
+            <h3>1. Litigation &amp; Trial Advocacy</h3>
+            <ul class="check-list">
+              <li>Civil and criminal litigation management</li>
+              <li>Examination and cross-examination of witnesses</li>
+              <li>Preparation of oral arguments and written submissions</li>
+              <li>Analysis of documentary, medical and forensic evidence</li>
+              <li>Court proceedings across trial and appellate forums</li>
+            </ul>
+          </div>
+          <div class="card-box">
+            <h3>2. Legal Drafting &amp; Appellate Work</h3>
+            <ul class="check-list">
+              <li>Drafting of plaints, written statements, counters &amp; affidavits</li>
+              <li>Preparation of statutory legal notices and replies</li>
+              <li>Drafting of criminal complaints, bail &amp; anticipatory bail petitions</li>
+              <li>Drafting of writ petitions, appeals and revisions</li>
+              <li>Legal research and interpretation of statutory provisions</li>
+            </ul>
+          </div>
+          <div class="card-box">
+            <h3>3. Advisory, Title &amp; ADR Settlement</h3>
+            <ul class="check-list">
+              <li>Property title verification and formal legal opinions</li>
+              <li>Negotiation, mediation and settlement documentation (MoUs)</li>
+              <li>Client consultation and legal case assessment</li>
+              <li>Appreciation of radiology (CT/MRI) and autopsy records</li>
+              <li>Proficiency in MS Office and digital legal documentation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FREE INITIAL LEGAL GUIDANCE & PUBLIC LEGAL AWARENESS -->
+    <section id="free-guidance" class="section section-alt">
+      <div class="container">
+        <div class="free-guidance-box">
+          <span class="section-kicker" style="color:var(--gold-400);">Public Service Initiative</span>
+          <h2>Commitment to Free Legal Guidance and Public Legal Awareness</h2>
+          <p class="free-guidance-quote">
+            “Justice should not become inaccessible merely because a person is unable to afford legal consultation.”
+          </p>
+          <p>
+            With 24 years of experience in the legal profession, I extend my knowledge and professional experience towards the welfare of the public by offering <strong>FREE INITIAL LEGAL GUIDANCE AND GENERAL LEGAL AWARENESS</strong> to individuals who are in genuine need of legal assistance and are unable to afford legal consultation.
+          </p>
+          <p>
+            Through this initiative, I guide people in understanding their legal rights, statutory remedies, available legal procedures, and the appropriate course of action in matters relating to:
+          </p>
+
+          <div class="guidance-topics">
+            <span class="guidance-topic-pill">Civil &amp; Property Disputes</span>
+            <span class="guidance-topic-pill">Family &amp; Matrimonial Issues</span>
+            <span class="guidance-topic-pill">Maintenance &amp; Domestic Violence</span>
+            <span class="guidance-topic-pill">Criminal Law &amp; Proceedings</span>
+            <span class="guidance-topic-pill">Cheque Bounce (Sec. 138)</span>
+            <span class="guidance-topic-pill">Motor Accident Claims (MACT)</span>
+            <span class="guidance-topic-pill">Medical Negligence &amp; Consumer Disputes</span>
+            <span class="guidance-topic-pill">Employment Compensation Claims</span>
+            <span class="guidance-topic-pill">Inheritance &amp; Succession</span>
+            <span class="guidance-topic-pill">Constitutional Remedies &amp; Writs</span>
+            <span class="guidance-topic-pill">ADR, Mediation &amp; Settlements</span>
+          </div>
+
+          <div class="statutory-note">
+            <strong>IMPORTANT NOTE:</strong> Free initial guidance through this initiative is intended to promote legal awareness and assist people in understanding their legal position. Formal legal representation, drafting, filing of cases, and appearance before courts shall be subject to separate professional engagement and applicable arrangements. Eligible persons who require formal free legal services may also approach the appropriate <strong>District Legal Services Authority (DLSA), Ranga Reddy or Hyderabad</strong>, under the <strong>Legal Services Authorities Act, 1987</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. WEEKLY LEGAL AWARENESS ARTICLES (MARKDOWN BLOG PREVIEW) -->
+    <section id="legal-awareness-blog" class="section">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:2rem;">
+          <div>
+            <span class="section-kicker">Weekly Legal Awareness Articles</span>
+            <h2 class="section-title" style="margin-bottom:0.35rem;">Public Legal Education &amp; Insights</h2>
+            <p class="section-subtitle">
+              Weekly educational articles simplifying legal provisions, property verification, medico-legal evidence, and dispute resolution.
+            </p>
+          </div>
+          <a href="blog.html" class="btn btn-navy">View All Weekly Articles →</a>
+        </div>
+
+        <div id="home-blog-preview" class="blog-grid">
+          <!-- Populated automatically from blogs/index.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. INTUITIVE CONTACT HUB -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Direct Contact Information</span>
+          <h2 class="section-title">Contact the Advocate</h2>
+          <p class="section-subtitle">
+            Reach out directly via WhatsApp, telephone, email, or visit the office chamber in L.B. Nagar, Hyderabad.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- WhatsApp Card -->
+          <div class="contact-card">
+            <div>
+              <span class="contact-card-label">Fastest Response • WhatsApp</span>
+              <h3>WhatsApp Message</h3>
+              <p>
+                <strong>+91 9963583757</strong><br />
+                Send a message on WhatsApp to schedule an office consultation or request initial guidance.
+              </p>
+            </div>
+            <a href="https://wa.me/919963583757?text=Namaste%20Advocate%20Tippani%20Narayana%20Reddy%20garu%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20inquire%20about%20a%20legal%20consultation." target="_blank" rel="noopener" class="btn btn-whatsapp">
+              Chat on WhatsApp →
+            </a>
+          </div>
+
+          <!-- Telephone Card -->
+          <div class="contact-card">
+            <div>
+              <span class="contact-card-label">Direct Telephone Numbers</span>
+              <h3>Call the Advocate</h3>
+              <p>
+                Primary: <strong><a href="tel:+919963583757" style="color:var(--navy-900);">+91 9963583757</a></strong><br />
+                Alternate: <strong><a href="tel:+917396365979" style="color:var(--navy-900);">+91 7396365979</a></strong>
+              </p>
+            </div>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <a href="tel:+919963583757" class="btn btn-navy btn-sm" style="flex:1;">Call Primary</a>
+              <button type="button" class="btn btn-outline btn-sm" data-copy="9963583757">Copy Number</button>
+            </div>
+          </div>
+
+          <!-- Email Card -->
+          <div class="contact-card">
+            <div>
+              <span class="contact-card-label">Electronic Mail</span>
+              <h3>Email Correspondence</h3>
+              <p>
+                <strong>narayanreddy.tippani@gmail.com</strong><br />
+                For sharing background dates, case references, or consultation requests.
+              </p>
+            </div>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <a href="mailto:narayanreddy.tippani@gmail.com" class="btn btn-navy btn-sm" style="flex:1;">Send Email</a>
+              <button type="button" class="btn btn-outline btn-sm" data-copy="narayanreddy.tippani@gmail.com">Copy Email</button>
+            </div>
+          </div>
+
+          <!-- Office Address Card -->
+          <div class="contact-card">
+            <div>
+              <span class="contact-card-label">Office Chamber Address</span>
+              <h3>TJB ADVOCATES AND ASSOCIATES</h3>
+              <p>
+                H. No. 11-14-328, Srinagar Colony,<br />
+                Beside DVM Degree &amp; PG College,<br />
+                L.B. Nagar, Hyderabad – 500074, Telangana.
+              </p>
+            </div>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <a href="https://www.google.com/maps/search/?api=1&query=DVM+Degree+%26+PG+College+Srinagar+Colony+LB+Nagar+Hyderabad+500074" target="_blank" rel="noopener" class="btn btn-gold btn-sm" style="flex:1;">Open in Maps</a>
+              <button type="button" class="btn btn-outline btn-sm" data-copy="TJB ADVOCATES AND ASSOCIATES, H. No. 11-14-328, Srinagar Colony, Beside DVM Degree & PG College, L.B. Nagar, Hyderabad - 500074, Telangana">Copy Address</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Permanent Bar Council of India Compliance Declaration -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer-box">
+        <strong>Bar Council of India Regulatory Disclaimer (Rule 36, Part VI, Chapter II):</strong>
+        This website is maintained solely as an informational and educational platform describing the academic qualifications, Bar Council enrolment details (<strong>TS/1286/2002</strong>), areas of practice, and public legal awareness initiatives of <strong>Advocate Tippani Narayana Reddy</strong>. It does not constitute advertising, solicitation of work, or formal legal advice.
+        <a href="#bci-disclaimer-modal" id="reopen-bci-disclaimer" style="color:var(--gold-400);margin-left:0.4rem;">Review Full Disclaimer</a>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+        <div>
+          <strong style="color:#ffffff;">TIPPANI NARAYANA REDDY, ADVOCATE</strong> — B.A., LL.B., LL.M. (Corporate Law), PGDADR (NALSAR), LL.M. (Constitutional Law)<br />
+          <span>Bar Council Enrolment No.: TS/1286/2002 • TJB Advocates and Associates, L.B. Nagar, Hyderabad – 500074</span>
+        </div>
+        <div>
+          <a href="blog.html" style="color:var(--gold-400);text-decoration:none;font-weight:600;">Weekly Legal Awareness Blog →</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Quick Contact Bar -->
+  <nav class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a href="https://wa.me/919963583757?text=Namaste%20Advocate%20Tippani%20Narayana%20Reddy%20garu%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20inquire%20about%20a%20legal%20consultation." target="_blank" rel="noopener" class="sticky-wa">
+      <span>WhatsApp</span>
+    </a>
+    <a href="tel:+919963583757">
+      <span>Call 1</span>
+    </a>
+    <a href="tel:+917396365979">
+      <span>Call 2</span>
+    </a>
+    <a href="#contact">
+      <span>Office</span>
+    </a>
+  </nav>
+
+  <script src="blogs/index.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
